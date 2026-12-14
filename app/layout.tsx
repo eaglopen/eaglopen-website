@@ -6,18 +6,18 @@ export const metadata: Metadata = {
   title: 'v0 App',
   description: 'Created with v0',
   generator: 'v0.app',
+  applicationName: 'EAGLOPEN',
+  manifest: '/site.webmanifest',
+  openGraph: {
+    siteName: 'EAGLOPEN',
+  },
   icons: {
     icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
+      { url: '/favicon_v2.ico', sizes: '48x48' },
+      { url: '/favicon48.png', sizes: '48x48', type: 'image/png' },
+      { url: '/favicon192.png', sizes: '192x192', type: 'image/png' },
     ],
-    apple: '/apple-icon.png',
+    apple: '/appletouch180.png',
   },
 }
 
