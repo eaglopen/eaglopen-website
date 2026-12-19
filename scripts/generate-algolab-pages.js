@@ -132,6 +132,7 @@ function buildPage(participant, slug) {
 <link rel="apple-touch-icon" href="/appletouch180.png">
 <meta property="og:site_name" content="EAGLOPEN">
 <meta name="application-name" content="EAGLOPEN">
+<meta name="apple-mobile-web-app-title" content="EAGLOPEN">
 <link rel="manifest" href="/site.webmanifest">
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
